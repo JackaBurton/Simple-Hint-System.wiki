@@ -66,3 +66,18 @@ The position where the box stops moving up during the bobbing animation
 **Bottom location**  
 The position where the box stops moving down during the bobbing animation  
 
+## Image  
+
+**Image Toggle**  
+Toggles on / off the profile image that can be attached to the left side of the text display box widget. (good if you want to have someone talking!)  
+**Image 2D**  
+The profile picture image for the text display box, there are a few pre-made ones included in the plugin, but feel free to add your own!
+  
+<img width="415" height="172" alt="image" src="https://github.com/user-attachments/assets/04633eab-a8b2-4591-b5c4-c63770bc6680" />
+
+##Glow  
+
+**Glow?**  
+Toggles on / off a point light inside the hint box mesh to provide a glowing effect for darker places (won't work when there is no Box Object mesh)  
+**Brightness**  
+Sets a brightness number value to increase / decrease the brightness of the glowing effect.  
