@@ -3,17 +3,17 @@
 ## Hint Contents
 
 **Screen Position:**
-- Controls the on screen X and Y positions of the text box Widget.
+Controls the on screen X and Y positions of the text box Widget.
 **Hint Text**
-- Write what you want to appear in the text box widget
+Write what you want to appear in the text box widget
 **Text Size**
-- The size of the text that you wrote in Hint text
+The size of the text that you wrote in Hint text
 **Outline Size**
-- The amount of outline you want around your text (may not work very well with custom fonts)
+The amount of outline you want around your text (may not work very well with custom fonts)
 **Letter Spacing**
-- The space between characters in Hint Text
+The space between characters in Hint Text
 **Text Color**
-- The colour of the text in Hint Text
+The colour of the text in Hint Text
 **Outline Color**
 The colour of the outline surrounding the text you wrote in Hint Text
 **Font**
