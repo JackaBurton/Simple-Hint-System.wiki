@@ -19,5 +19,19 @@ The colour of the outline surrounding the text you wrote in Hint Text
 **Font**
 The font that gets used for the Hint Text, the plugin comes with 4 custom fonts in the font folder, however you are free to add your own too!
 
-<img width="559" height="57" alt="image" src="https://github.com/user-attachments/assets/1e2305fa-8319-4931-8170-a48d48aa0e3b" /><img width="93" height="122" alt="image" src="https://github.com/user-attachments/assets/f8fac720-07f5-4345-aee0-8f36ac6cd815" />
+<img width="93" height="122" alt="image" src="https://github.com/user-attachments/assets/f8fac720-07f5-4345-aee0-8f36ac6cd815" />
+<img width="559" height="57" alt="image" src="https://github.com/user-attachments/assets/1e2305fa-8319-4931-8170-a48d48aa0e3b" />
+
+**Box Color**
+The colour of the text box container widget
+**Box Image**
+Replaces the default rectangle text box container with a custom image, there are a few included with the plugin, however you are free to add your own too!
+
+<img width="308" height="169" alt="image" src="https://github.com/user-attachments/assets/81f1e8c5-67b9-42ff-af54-da834e3b14ed" />
+
+**Fade in?**
+Adds a fade in effect animation when the widget is added to the screen
+**Fade out?**
+Adds a fade out effect animation when the widget is removed from the screen
+
 
