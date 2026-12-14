@@ -1,4 +1,12 @@
-# Simple Hint System Wiki
+# Simple Hint System Wiki   
+
+In order to start using this plugin, you first need to know how it works!  
+
+- First, open the folder labelled "Blueprints"  
+- Second, drag the blueprint object called "BP_Hint" into your scene  
+- Third, click on the blueprint object and select in the details panel "BP_Hint(Self)" and you can see all the options you will need  
+
+This document goes over each of the available features in order of their appearance in the details panel.   
 
 ## Hint Contents
 
