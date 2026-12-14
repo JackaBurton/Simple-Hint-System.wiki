@@ -41,8 +41,6 @@ Replaces the default rectangle text box container with a custom image, there are
 <img width="89" height="119" alt="image" src="https://github.com/user-attachments/assets/98e94c03-c254-4d90-9f32-f7a400570001" />
 <img width="556" height="56" alt="image" src="https://github.com/user-attachments/assets/20d67faf-2a6e-4862-9b5a-4ab5df6c2c73" />  
 
-<img width="308" height="169" alt="image" src="https://github.com/user-attachments/assets/81f1e8c5-67b9-42ff-af54-da834e3b14ed" />
-
 **Fade in?**  
 Adds a fade in effect animation when the widget is added to the screen  
 **Fade out?**  
