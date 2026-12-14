@@ -74,7 +74,7 @@ Toggles on / off the profile image that can be attached to the left side of the 
 The profile picture image for the text display box, there are a few pre-made ones included in the plugin, but feel free to add your own!
   
 <img width="415" height="172" alt="image" src="https://github.com/user-attachments/assets/04633eab-a8b2-4591-b5c4-c63770bc6680" />
-
+  
 ##Glow  
 
 **Glow?**  
