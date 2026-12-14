@@ -37,6 +37,7 @@ The colour of the text box container widget
 **Box Image**  
 Replaces the default rectangle text box container with a custom image, there are a few included with the plugin, however you are free to add your own too!  
 
+<img width="89" height="119" alt="image" src="https://github.com/user-attachments/assets/98e94c03-c254-4d90-9f32-f7a400570001" />
 <img width="308" height="169" alt="image" src="https://github.com/user-attachments/assets/81f1e8c5-67b9-42ff-af54-da834e3b14ed" />
 
 **Fade in?**  
