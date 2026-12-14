@@ -1,5 +1,7 @@
 # Simple Hint System Wiki   
 
+## Getting Started  
+
 In order to start using this plugin, you first need to know how it works!  
 
 - First, open the folder labelled "Blueprints"  
