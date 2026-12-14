@@ -75,7 +75,7 @@ The profile picture image for the text display box, there are a few pre-made one
   
 <img width="415" height="172" alt="image" src="https://github.com/user-attachments/assets/04633eab-a8b2-4591-b5c4-c63770bc6680" />
   
-##Glow  
+## Glow
 
 **Glow?**  
 Toggles on / off a point light inside the hint box mesh to provide a glowing effect for darker places (won't work when there is no Box Object mesh)  
