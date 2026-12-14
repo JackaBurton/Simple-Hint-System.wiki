@@ -44,4 +44,23 @@ Adds a fade in effect animation when the widget is added to the screen
 **Fade out?**  
 Adds a fade out effect animation when the widget is removed from the screen  
 
+## Hint Box
+
+**Hint Box**  
+Toggles on / off the physical static mesh object in the game world, use if you want to only use the trigger box and no static meshes  
+**Box Object**  
+where the static mesh of the Hint object is stored / changed. Can be switched to whatever static mesh you want!  
+
+<img width="560" height="58" alt="image" src="https://github.com/user-attachments/assets/86e10491-2e46-4341-b7c3-8638f208a98b" />  
+
+**Collision box scale**  
+Controls the scale of the collision box that controls the appearance and removal of the hint widget, has options for X, Y and Z.  
+**Rotate**  
+Toggles the rotating animation of the box object static mesh.  
+**Bobbing**  
+Toggles the bobbing up and down animation of the box static mesh.  
+**Top location**  
+The position where the box stops moving up during the bobbing animation  
+**Bottom location**  
+The position where the box stops moving down during the bobbing animation  
 
